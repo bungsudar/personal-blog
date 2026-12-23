@@ -5,14 +5,15 @@ date: 2024-07-17T14:39:40+08:00
 lang: id
 keywords: Email, Saweria, Donasi
 
-image: /images/astro/astro.png
+image: /images/saweria/saweria.jpg
 
 description: "Cara Ganti Email Baru di Saweria"
 ---
 
 Pada kesempatan kali ini saya akan membagikan pengalaman saya dimana ribet nya ganti email di saweria.co, kenapa saya katakan ribet karena banyak syarat yang di ajukan kaya pinjol saja.
 
-## Apa itu Saweria? 
+## Apa itu Saweria?
+![saweria](/images/saweria/saweria.jpg) 
 **Saweria** adalah platform monetisasi dan donasi asal Indonesia yang memungkinkan kreator konten (streamer, YouTuber, musisi, dll) menerima dukungan finansial langsung dari penggemar. Saweria mendukung pembayaran lokal seperti GoPay, OVO, DANA, LinkAja, dan QRIS, serta terintegrasi dengan OBS untuk tampilan overlay interaktif.
 
 Awalnya saya masih menggunakan email lama karena ada saldo disana dan ingin di cairkan maka harus mendapatkan konfirmasi dari email sebelum nya. 
