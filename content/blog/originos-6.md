@@ -32,3 +32,7 @@ Untuk dowloud file ini setiap ponsel tentu beda - beda kalau punya saya ini hamp
 - Konektivitas lintas ekosistem: Mendukung Office Kit untuk screen mirroring, transfer file, dan kerja sama dengan Windows maupun Mac, serta fitur berbagi cepat antarperangkat termasuk ke iPhone.
 
 Dengan fitur yang ada di atas maka seperti iPhone ponsel ini dengan keunggulan smooth nya. 
+
+## Tampilan Tentang Ponsel
+![origin os 6](/images/originos/1os.png) 
+Setelah Update maka tampilan nya akan seperti ini, dimana menjadi lebih detail keterangan nya. kalau  yang dulu seperti kaku aja kalau antar muka nya. 
