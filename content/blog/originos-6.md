@@ -3,7 +3,7 @@ title: "Akhirnya, Dapat Upgrade Origin OS 6"
 draft: false
 date: 2026-07-11T06:12:40+08:00
 lang: id
-keywords: Astrojs, Hugo, Template
+keywords: Origin OS, Vivo y19, Origin OS 6, Vivo y19s Pro
 
 image: /images/originos/originos6.jpeg
 
@@ -22,3 +22,13 @@ OriginOS 6 adalah antarmuka kustom berbasis Android dari vivo yang dirilis globa
 
 Untuk dowloud file ini setiap ponsel tentu beda - beda kalau punya saya ini hampir 4 GB size file nya. jadi jika kalian ingin update jadi harus ada jaringan yang kencang supaya lancar. 
 
+
+## Fitur & Keunggulan Utama
+
+- Origin Island (dan drag-and-drop): Area notifikasi/aktivitas dinamis di sekitar kamera depan yang juga mendukung pemindahan konten antar-aplikasi (seperti Drag and Go / Super Drag).
+- Performa & efisiensi: Mengandalkan mesin optimasi seperti Origin Smooth Engine, Blue River Engine, serta Snap-Up Engine untuk membantu responsivitas saat momen cepat (misalnya war tiket).
+- Desain & kustomisasi: Membawa efek blur berlapis, tipografi vivo Sans, gaya lock screen dan widget baru, serta Private Space untuk mengunci data sensitif.
+- AI on-device: Mencakup pencarian dokumen/file berbasis konteks (AI Search), caption/transkrip real-time, serta penyuntingan foto/objek.
+- Konektivitas lintas ekosistem: Mendukung Office Kit untuk screen mirroring, transfer file, dan kerja sama dengan Windows maupun Mac, serta fitur berbagi cepat antarperangkat termasuk ke iPhone.
+
+Dengan fitur yang ada di atas maka seperti iPhone ponsel ini dengan keunggulan smooth nya. 
