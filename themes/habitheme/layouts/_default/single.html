@@ -30,9 +30,6 @@
                   </svg>
                   <time datetime="{{.Date}}" title='Posted on {{.Date.Format " January 02, 2006 - 3:04 PM"}}'>{{.Date.Format
                      "January 02, 2006"}}</time>
-                  <p class="text-slate-400 text-center">
-      {{ .ReadingTime }} min read
-                     </p>
                </label>
                <label
                   title='
@@ -52,6 +49,9 @@
                   </svg>
                   <span class="uppercase">{{ if .Params.lang }}{{ .Params.lang }}{{ end }}</span>
                </label>
+               <p class="text-slate-400 text-center">
+       &middot; {{ .ReadingTime }} min read
+               </p>
             </div>
             <hr>
          </header>
