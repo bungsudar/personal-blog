@@ -1,6 +1,6 @@
-baseURL = 'https://www.sudarblogger.web.id'
+baseURL = 'https://www.sudar.id'
 languageCode = 'en-us'
-title = 'Blog Kang Sudar'
+title = 'Sudar Blogger'
 theme = 'habitheme'
 relativeURLs = true
 enableRobotsTXT = false
