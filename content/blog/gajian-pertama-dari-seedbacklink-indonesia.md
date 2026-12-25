@@ -5,7 +5,7 @@ date: 2025-03-27T01:12:40+08:00
 lang: id
 keywords: Adsense, Gajian, Seedbacklink.com
 
-image: /images/astro/astro.png
+image: /images/money/seedbacklink.png
 
 description: "Merasakan Gajian Pertama dari Seedbacklink.com"
 ---
