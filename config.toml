@@ -1,4 +1,4 @@
-baseURL = 'https://www.sudar.id'
+baseURL = 'https://sudar.id'
 languageCode = 'en-us'
 title = 'Sudar Blogger'
 theme = 'habitheme'
